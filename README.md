@@ -1,8 +1,8 @@
-# Pass-Game
+# PassGame
 
 このWebアプリは，決められたルールに従ってパスワードを設定するアプリです．neal.funのサブセット版です．
 
-https://pass-game.glaesses.net
+https://passgame.glaesses.net
 
 
 ## ローカル開発
